@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Platform — 6 Trader</title>
+  <meta name="description" content="How the 6 Trader multi-broker platform works." />
+  <link rel="icon" href="assets/favicon.png" />
+  <meta property="og:title" content="Platform — 6 Trader" />
+  <meta property="og:description" content="How the 6 Trader multi-broker platform works." />
+  <meta property="og:image" content="assets/og-image.png" />
+  <link rel="stylesheet" href="css/brand.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="nav" aria-label="Primary">
+    <a class="brand" href="index.html"><img src="assets/icon.png" alt="" width="36" height="36" /><span>6 Trader</span></a>
+    <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="nav-links">Menu</button>
+    <ul class="nav-links" id="nav-links" data-nav-links>
+      <li><a href="platform.html">Platform</a></li>
+      <li><a href="features.html">Features</a></li>
+      <li><a href="download.html">Download</a></li>
+      <li><a href="support.html">Support</a></li>
+      <li><a class="btn btn-primary" href="download.html" style="padding:.55rem 1rem;font-size:.85rem">Get the app</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section class="page-hero">
+  <div class="section-inner">
+    <div class="eyebrow">Platform</div>
+    <h1>One client. Approved broker servers.</h1>
+    <p>6 Trader connects to licensed broker endpoints over HTTPS and keeps each account session isolated.</p>
+  </div>
+</section>
+<section class="section" style="padding-top:1rem">
+  <div class="section-inner prose">
+    
+      <h2>How connections work</h2>
+      <p>Traders select an approved broker from a curated directory (or a pinned HTTPS endpoint in single-broker builds). REST and realtime SignalR traffic use that broker’s API root — not a central trade proxy.</p>
+      <ul>
+        <li>Public HTTPS only for production brokers</li>
+        <li>Account credentials never sent to the directory</li>
+        <li>Tokens and caches namespaced per broker and account</li>
+        <li>Switching brokers cancels in-flight requests and remounts trading state</li>
+      </ul>
+      <h2>Who it is for</h2>
+      <p>Brokers running the SixTrader / 6 Trader stack who want a polished shared mobile and web client for their traders.</p>
+      <div class="note">Directory URLs and broker approvals are operated separately from this marketing site. Contact support to discuss onboarding.</div>
+    
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <img src="assets/icon.png" alt="6 Trader" width="48" height="48" />
+      <strong>6 Trader</strong>
+      <p>Professional multi-broker trading for mobile and desktop.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Product</h4>
+      <a href="platform.html">Platform</a>
+      <a href="features.html">Features</a>
+      <a href="download.html">Download</a>
+      <a href="support.html">Support</a>
+    </div>
+    <div class="footer-col">
+      <h4>Legal</h4>
+      <a href="risk.html">Risk disclosure</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="terms.html">Terms</a>
+      <a href="cookies.html">Cookies</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>&copy; <span data-year></span> 6 Trader. All rights reserved.</span>
+    <span>Trading involves risk. Capital is at risk.</span>
+  </div>
+</footer>
+<script src="js/main.js"></script>
+
+</body>
+</html>
