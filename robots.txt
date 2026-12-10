@@ -1,4 +1,7 @@
 User-agent: *
 Allow: /
+Disallow: /scripts/
+Disallow: /docs/
+Disallow: /assets/brand/
 
 Sitemap: https://sixtrader.com/sitemap.xml

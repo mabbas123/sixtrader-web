@@ -1,12 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://sixtrader.com/</loc></url>
-  <url><loc>https://sixtrader.com/platform.html</loc></url>
-  <url><loc>https://sixtrader.com/features.html</loc></url>
-  <url><loc>https://sixtrader.com/download.html</loc></url>
-  <url><loc>https://sixtrader.com/risk.html</loc></url>
-  <url><loc>https://sixtrader.com/privacy.html</loc></url>
-  <url><loc>https://sixtrader.com/terms.html</loc></url>
-  <url><loc>https://sixtrader.com/cookies.html</loc></url>
-  <url><loc>https://sixtrader.com/support.html</loc></url>
+  <url><loc>https://sixtrader.com/</loc><lastmod>2026-12-10</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://sixtrader.com/download.html</loc><lastmod>2026-12-10</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://sixtrader.com/company.html</loc><lastmod>2026-12-10</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://sixtrader.com/risk.html</loc><lastmod>2026-12-10</lastmod><changefreq>monthly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://sixtrader.com/privacy.html</loc><lastmod>2026-12-10</lastmod><changefreq>monthly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://sixtrader.com/terms.html</loc><lastmod>2026-12-10</lastmod><changefreq>monthly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://sixtrader.com/disclaimer.html</loc><lastmod>2026-12-10</lastmod><changefreq>monthly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://sixtrader.com/cookies.html</loc><lastmod>2026-12-10</lastmod><changefreq>monthly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://sixtrader.com/delete-account.html</loc><lastmod>2026-12-10</lastmod><changefreq>monthly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://sixtrader.com/support.html</loc><lastmod>2026-12-10</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://sixtrader.com/platform.html</loc><lastmod>2026-12-10</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://sixtrader.com/features.html</loc><lastmod>2026-12-10</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://sixtrader.com/pricing.html</loc><lastmod>2026-12-10</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://sixtrader.com/contact.html</loc><lastmod>2026-12-10</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 </urlset>

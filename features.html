@@ -2,83 +2,232 @@
 <html lang="en">
 <head>
   <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Features — 6 Trader</title>
-  <meta name="description" content="Charts, accounts, watchlists, and more in 6 Trader." />
-  <link rel="icon" href="assets/favicon.png" />
-  <meta property="og:title" content="Features — 6 Trader" />
-  <meta property="og:description" content="Charts, accounts, watchlists, and more in 6 Trader." />
-  <meta property="og:image" content="assets/og-image.png" />
-  <link rel="stylesheet" href="css/brand.css" />
-  <link rel="stylesheet" href="css/layout.css" />
   
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Features — AI, MCP, LP Bridge & Matching Engine | 6 Trader</title>
+  <meta name="description" content="Explore 6 Trader features: AI trading assistant, MCP server, LP bridge, in-house matching engine, strategies, custom indicators, automation, copy trading, risk management and branded apps." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://sixtrader.com/features.html" />
+  <meta name="theme-color" content="#050508" />
+  <meta name="author" content="CODING AI LABS LTD" />
+  <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <link rel="manifest" href="site.webmanifest" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="6 Trader" />
+  <meta property="og:locale" content="en_GB" />
+  <meta property="og:url" content="https://sixtrader.com/features.html" />
+  <meta property="og:title" content="Features — AI, MCP, LP Bridge & Matching Engine | 6 Trader" />
+  <meta property="og:description" content="Explore 6 Trader features: AI trading assistant, MCP server, LP bridge, in-house matching engine, strategies, custom indicators, automation, copy trading, risk management and branded apps." />
+  <meta property="og:image" content="https://sixtrader.com/assets/og/og-default.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="6 Trader — AI-native white label trading platform by Coding AI Labs" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Features — AI, MCP, LP Bridge & Matching Engine | 6 Trader" />
+  <meta name="twitter:description" content="Explore 6 Trader features: AI trading assistant, MCP server, LP bridge, in-house matching engine, strategies, custom indicators, automation, copy trading, risk management and branded apps." />
+  <meta name="twitter:image" content="https://sixtrader.com/assets/og/og-default.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Sora:wght@500;600;700&display=swap" />
+  <link rel="stylesheet" href="css/brand.css?v=8" />
+  <link rel="stylesheet" href="css/layout.css?v=8" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://sixtrader.com/#org","name":"CODING AI LABS LTD","alternateName":"Coding AI Labs","url":"https://codingailabs.com","logo":"https://sixtrader.com/assets/icon-512.png","email":"info@codingailabs.com","telephone":"+44 7452023861","address":{"@type":"PostalAddress","streetAddress":"71–75 Shelton Street, Covent Garden","addressLocality":"London","postalCode":"WC2H 9JQ","addressCountry":"GB"},"contactPoint":[{"@type":"ContactPoint","contactType":"sales","telephone":"+44 7452023861","email":"info@codingailabs.com","availableLanguage":["English"],"url":"https://sixtrader.com/contact.html"},{"@type":"ContactPoint","contactType":"customer support","telephone":"+44 7452023861","email":"support@sixtrader.com","availableLanguage":["English"],"url":"https://sixtrader.com/support.html"}],"sameAs":["https://codingailabs.com"]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://sixtrader.com/"},{"@type":"ListItem","position":2,"name":"Features","item":"https://sixtrader.com/features.html"}]},{"@type":"SoftwareApplication","@id":"https://sixtrader.com/#software","name":"6 Trader","applicationCategory":"FinanceApplication","applicationSubCategory":"White label trading platform","operatingSystem":"Web, iOS, Android","url":"https://sixtrader.com/","image":"https://sixtrader.com/assets/og/og-default.png","description":"AI-native white label trading platform for brokers and prop firms with an LP bridge, matching engine, MCP support, strategies, indicators and automation.","publisher":{"@id":"https://sixtrader.com/#org"},"offers":{"@type":"AggregateOffer","priceCurrency":"USD","lowPrice":"990","highPrice":"3490","offerCount":"4","url":"https://sixtrader.com/pricing.html"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Does 6 Trader support liquidity providers?","acceptedAnswer":{"@type":"Answer","text":"Yes. The built-in LP bridge connects to multiple liquidity providers over FIX 4.4 and REST, with aggregation, markups and routing rules per group."}},{"@type":"Question","name":"What is MCP support?","acceptedAnswer":{"@type":"Answer","text":"MCP (Model Context Protocol) lets AI assistants connect to the platform through a secure, permissioned server. Brokers decide which tools are enabled — for example market data, account information or order preparation — and traders confirm every order."}},{"@type":"Question","name":"Can traders run strategies and custom indicators?","acceptedAnswer":{"@type":"Answer","text":"Yes. Traders can build strategies without code, use a scripting SDK for custom indicators and automated strategies, backtest them, and trigger actions from alerts and webhooks."}},{"@type":"Question","name":"Can 6 Trader bridge to another trading platform?","acceptedAnswer":{"@type":"Answer","text":"Yes. The bridge can route flow between 6 Trader and external trading platforms or liquidity venues via FIX and API connectors, so you can migrate gradually or run platforms side by side."}}]}]}</script>
+  <link rel="stylesheet" href="css/devices.css?v=8" />
+  <link rel="stylesheet" href="css/sections.css?v=8" />
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to content</a>
 
 <header class="site-header">
   <nav class="nav" aria-label="Primary">
-    <a class="brand" href="index.html"><img src="assets/icon.png" alt="" width="36" height="36" /><span>6 Trader</span></a>
+    <a class="brand" href="index.html" aria-label="6 Trader home"><img src="assets/icon-128.webp" alt="" width="40" height="40" /><span class="brand-word" aria-hidden="true">Trader</span></a>
     <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="nav-links">Menu</button>
     <ul class="nav-links" id="nav-links" data-nav-links>
       <li><a href="platform.html">Platform</a></li>
       <li><a href="features.html">Features</a></li>
+      <li><a href="pricing.html">Pricing</a></li>
       <li><a href="download.html">Download</a></li>
-      <li><a href="support.html">Support</a></li>
-      <li><a class="btn btn-primary" href="download.html" style="padding:.55rem 1rem;font-size:.85rem">Get the app</a></li>
+      <li><a href="company.html">Company</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a class="btn btn-primary" href="contact.html" style="padding:.55rem 1rem;font-size:.85rem">Book a demo</a></li>
     </ul>
   </nav>
 </header>
+<main id="main">
 
-<section class="page-hero">
+<section class="page-hero rich">
   <div class="section-inner">
-    <div class="eyebrow">Features</div>
-    <h1>Everything you need to stay in the market</h1>
-    <p>A focused feature set for day-to-day trading — not a cluttered dashboard.</p>
-  </div>
-</section>
-<section class="section" style="padding-top:1rem">
-  <div class="section-inner prose">
-    
-      <div class="feature-grid" style="max-width:none">
-        <div class="feature-item"><h3>Market watch</h3><p>Track symbols with live updates and quick navigation into charts.</p></div>
-        <div class="feature-item"><h3>Trading charts</h3><p>Inspect price action with a dark, high-contrast charting experience.</p></div>
-        <div class="feature-item"><h3>Accounts</h3><p>Add trading accounts, switch active sessions, and keep history scoped.</p></div>
-        <div class="feature-item"><h3>Orders &amp; positions</h3><p>Work pending orders and open exposure with clear account context.</p></div>
-        <div class="feature-item"><h3>Multi-broker picker</h3><p>Search and select approved live or demo broker servers.</p></div>
-        <div class="feature-item"><h3>Notifications-ready</h3><p>Architecture prepared for alerts as your broker enables them.</p></div>
-      </div>
-    
+    <div class="eyebrow">Platform features</div>
+    <h1>Everything a modern brokerage needs — <span class="glow-text">in one platform</span></h1>
+    <p>AI-native trading, a built-in LP bridge, a fast matching engine, automation and branded apps. Built by Coding AI Labs for CFD brokers and prop firms.</p>
+    <div class="hero-actions"><a class="btn btn-primary" href="contact.html">Book a demo</a><a class="btn btn-secondary" href="pricing.html">View pricing</a></div>
   </div>
 </section>
 
+<section class="section">
+  <div class="section-inner feat-split">
+    <div data-reveal>
+      <div class="eyebrow">AI &amp; MCP</div>
+      <h2>AI-native trading, <span class="glow-text">with the broker in control</span></h2>
+      <p>6 Trader is built for the AI era. Traders get an assistant inside the app, and brokers get an MCP server that lets approved AI assistants work with the platform safely.</p>
+      <ul class="check-list"><li><b>AI trading assistant</b> — market summaries, chart explanations and risk checks in plain language</li><li><b>MCP server for traders</b> — connect MCP-compatible AI assistants to market data and accounts; every order needs the trader’s confirmation</li><li><b>MCP for back office</b> — let your team query CRM, risk and reporting data with AI</li><li><b>Broker guardrails</b> — off by default, per-group permissions, full audit log</li><li><b>AI risk alerts</b> — unusual exposure, margin and behaviour signals for your dealing desk</li></ul>
+    </div>
+    <div class="feat-visual" data-reveal>
+      <div class="phone" style="--s:.9"><div class="phone-screen" data-app-screen="ai"></div><div class="phone-island"></div><div class="phone-glare"></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="section-inner">
+    <div class="section-head center" data-reveal>
+      <div class="eyebrow">Execution &amp; liquidity</div>
+      <h2>Fast execution, <span class="glow-text">any liquidity</span></h2>
+      <p>Route every order the way your business model needs — with an in-house matching engine and a multi-LP bridge built into the platform.</p>
+    </div>
+    <div class="tilt-grid">
+      <div class="tilt-card" data-tilt="8" data-reveal><span class="tilt-ico"><svg viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg></span><h3>Matching engine</h3><p>Low-latency in-house matching engine for A-book, B-book and hybrid models, with internalisation and liquidity reuse.</p></div>
+      <div class="tilt-card" data-tilt="8" data-reveal><span class="tilt-ico"><svg viewBox="0 0 24 24"><path d="M9 2v6M15 2v6M6 8h12v4a6 6 0 01-12 0zM12 18v4"/></svg></span><h3>LP bridge</h3><p>Connect multiple liquidity providers over FIX 4.4 / REST with price aggregation, markups, sessions and failover.</p></div>
+      <div class="tilt-card" data-tilt="8" data-reveal><span class="tilt-ico"><svg viewBox="0 0 24 24"><circle cx="5" cy="6" r="2"/><circle cx="19" cy="6" r="2"/><circle cx="12" cy="18" r="2"/><path d="M7 6h10M6 8l5 8M18 8l-5 8"/></svg></span><h3>Bridge to external platforms</h3><p>Route flow between 6 Trader and external trading platforms or venues — run side by side or migrate step by step.</p></div>
+      <div class="tilt-card" data-tilt="8" data-reveal><span class="tilt-ico"><svg viewBox="0 0 24 24"><path d="M3 17l5-5 4 4 8-8"/><path d="M14 8h6v6"/></svg></span><h3>Smart order routing</h3><p>Rules by group, symbol, volume and client profile. Partial fills, slippage settings and execution reports.</p></div>
+      <div class="tilt-card" data-tilt="8" data-reveal><span class="tilt-ico"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></span><h3>Risk & auto-hedging</h3><p>Real-time exposure, margin and stop-out rules, negative balance protection settings and automatic hedging thresholds.</p></div>
+      <div class="tilt-card" data-tilt="8" data-reveal><span class="tilt-ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 010 18M12 3a14 14 0 000 18"/></svg></span><h3>Multi-asset</h3><p>Forex, metals, indices, commodities, share CFDs and crypto CFDs — with swaps, commissions and trading sessions.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="section-inner feat-split reverse">
+    <div class="feat-visual" data-reveal>
+      <div class="phone" style="--s:.9"><div class="phone-screen" data-app-screen="chart" data-symbol="XAUUSD"></div><div class="phone-island"></div><div class="phone-glare"></div></div>
+    </div>
+    <div data-reveal>
+      <div class="eyebrow">Strategies, indicators &amp; automation</div>
+      <h2>From idea to <span class="glow-text">automated strategy</span></h2>
+      <p>Give traders professional tools without leaving the app.</p>
+      <ul class="check-list"><li><b>No-code strategy builder</b> — conditions, entries, exits and risk rules</li><li><b>Scripting SDK</b> — custom indicators and automated strategies</li><li><b>Backtesting</b> on historical data with performance reports</li><li><b>Alerts &amp; webhooks</b> — trigger orders or notifications from price, indicator or external signals</li><li><b>Copy &amp; social trading</b> — strategy providers, followers and performance fees</li><li><b>Advanced charting</b> — multi-timeframe charts, built-in indicators and drawing tools</li><li><b>Order types</b> — market, limit, stop, stop-limit, trailing stop, SL/TP and one-click trading</li></ul>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="section-inner">
+    <div class="section-head center" data-reveal>
+      <div class="eyebrow">Brokers &amp; prop firms</div>
+      <h2>Run the whole business <span class="glow-text">from one stack</span></h2>
+    </div>
+    <div class="tilt-grid">
+      <div class="tilt-card" data-tilt="8" data-reveal><span class="tilt-ico"><svg viewBox="0 0 24 24"><path d="M18 2l4 4-11 11-4-4z"/><path d="M7 13c-3 0-4 2-4 5 2 0 5 0 6-2"/></svg></span><h3>Full white label</h3><p>Your brand on web, iOS and Android — logo, colours, domain, languages and your own store listings.</p></div>
+      <div class="tilt-card" data-tilt="8" data-reveal><span class="tilt-ico"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2 21c.8-3.8 3.6-6 7-6s6.2 2.2 7 6"/><path d="M16 4.5a3.5 3.5 0 010 7M22 21c-.5-2.6-2-4.5-4-5.4"/></svg></span><h3>Manager & back office</h3><p>Groups, symbols, swaps, commissions, IB and affiliate structures, money managers and reports.</p></div>
+      <div class="tilt-card" data-tilt="8" data-reveal><span class="tilt-ico"><svg viewBox="0 0 24 24"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 01-10 0zM7 6H4v2a3 3 0 003 3M17 6h3v2a3 3 0 01-3 3"/></svg></span><h3>Prop firm module</h3><p>Challenges, evaluation rules, drawdown monitoring, funded accounts and payouts.</p></div>
+      <div class="tilt-card" data-tilt="8" data-reveal><span class="tilt-ico"><svg viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M16 8V5a2 2 0 00-2-2H5a2 2 0 00-2 2v9a2 2 0 002 2h3"/></svg></span><h3>CRM integration</h3><p>Native integration with Coding AI Labs Forex CRM and Prop CRM — KYC, payments and client portal.</p></div>
+      <div class="tilt-card" data-tilt="8" data-reveal><span class="tilt-ico"><svg viewBox="0 0 24 24"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6M14 4l-4 16"/></svg></span><h3>Open APIs</h3><p>REST, WebSocket and FIX APIs, webhooks and MCP for integrations, data and automation.</p></div>
+      <div class="tilt-card" data-tilt="8" data-reveal><span class="tilt-ico"><svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 018 0v4"/></svg></span><h3>Security</h3><p>HTTPS/TLS everywhere, 2FA, role-based access, audit logs, isolated sessions and DDoS-protected hosting.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="section-inner">
+    <div class="section-head center" data-reveal>
+      <div class="eyebrow">Why 6 Trader</div>
+      <h2>Modern platform vs <span class="glow-text">legacy trading platforms</span></h2>
+      <p>How 6 Trader compares with typical legacy desktop-first platforms many brokers still run.</p>
+    </div>
+    <div class="table-wrap" data-reveal>
+      <table class="compare-table">
+        <thead><tr><th>Capability</th><th class="us">6 Trader</th><th>Typical legacy platform</th></tr></thead>
+        <tbody>
+          <tr><td>Native AI assistant</td><td class="us">Included</td><td>Third-party add-on</td></tr>
+          <tr><td>MCP server for AI agents</td><td class="us">Included (Premium)</td><td>Rarely available</td></tr>
+          <tr><td>Built-in LP bridge</td><td class="us">Included</td><td>Separate bridge vendor</td></tr>
+          <tr><td>In-house matching engine</td><td class="us">Included (Premium)</td><td>Plugin or separate product</td></tr>
+          <tr><td>Bridge to external platforms</td><td class="us">Included</td><td>Limited</td></tr>
+          <tr><td>No-code strategies + scripting SDK</td><td class="us">Both</td><td>Proprietary scripting language only</td></tr>
+          <tr><td>Modern web, iOS &amp; Android apps</td><td class="us">Single codebase, fully branded</td><td>Desktop-first, limited branding</td></tr>
+          <tr><td>Integrated CRM &amp; prop module</td><td class="us">Native</td><td>Third-party</td></tr>
+          <tr><td>Pricing</td><td class="us">Transparent monthly licence</td><td>Setup fees + volume / account fees</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="demo-small">Comparison reflects general market positioning and is provided for information. Features depend on the selected plan.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="section-inner">
+    <div class="section-head" data-reveal><div class="eyebrow">FAQ</div><h2>Features — common questions</h2></div>
+    <div class="faq"><details><summary>Does 6 Trader support liquidity providers?</summary><div><p>Yes. The built-in LP bridge connects to multiple liquidity providers over FIX 4.4 and REST, with aggregation, markups and routing rules per group.</p></div></details><details><summary>What is MCP support?</summary><div><p>MCP (Model Context Protocol) lets AI assistants connect to the platform through a secure, permissioned server. Brokers decide which tools are enabled — for example market data, account information or order preparation — and traders confirm every order.</p></div></details><details><summary>Can traders run strategies and custom indicators?</summary><div><p>Yes. Traders can build strategies without code, use a scripting SDK for custom indicators and automated strategies, backtest them, and trigger actions from alerts and webhooks.</p></div></details><details><summary>Can 6 Trader bridge to another trading platform?</summary><div><p>Yes. The bridge can route flow between 6 Trader and external trading platforms or liquidity venues via FIX and API connectors, so you can migrate gradually or run platforms side by side.</p></div></details></div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="cta" data-reveal style="grid-template-columns:1fr">
+    <div>
+      <div class="eyebrow">Next step</div>
+      <h2>See every feature live</h2>
+      <p>Book a 30-minute walkthrough of the web terminal, apps, bridge, AI assistant and manager panel.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="contact.html">Book a live demo</a>
+        <a class="btn btn-secondary" href="https://wa.me/447452023861?text=Hi%2C%20I%20would%20like%20a%20demo%20of%20the%206%20Trader%20platform." target="_blank" rel="noopener">WhatsApp us</a>
+        <a class="btn btn-secondary" href="pricing.html">See pricing</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<!-- footer:start -->
 <footer class="site-footer">
   <div class="footer-inner">
     <div class="footer-brand">
-      <img src="assets/icon.png" alt="6 Trader" width="48" height="48" />
-      <strong>6 Trader</strong>
-      <p>Professional multi-broker trading for mobile and desktop.</p>
+      <a class="brand brand-lg" href="index.html" aria-label="6 Trader home"><img src="assets/icon-128.webp" alt="" width="52" height="52" /><span class="brand-word" aria-hidden="true">Trader</span></a>
+      <p>Professional multi-broker trading software for mobile and web.</p>
+      <p class="footer-parent">A product of <a href="https://codingailabs.com" target="_blank" rel="noopener">CODING AI LABS LTD</a></p>
     </div>
     <div class="footer-col">
       <h4>Product</h4>
-      <a href="platform.html">Platform</a>
+      <a href="platform.html">Platform for brokers</a>
       <a href="features.html">Features</a>
-      <a href="download.html">Download</a>
+      <a href="pricing.html">Pricing &amp; licences</a>
+      <a href="download.html">Download apps</a>
       <a href="support.html">Support</a>
+    </div>
+    <div class="footer-col">
+      <h4>Company</h4>
+      <a href="contact.html">Contact us</a>
+      <a href="https://wa.me/447452023861?text=Hi%20Coding%20AI%20Labs%2C%20I%20would%20like%20to%20know%20more%20about%20the%206%20Trader%20platform." target="_blank" rel="noopener">WhatsApp chat</a>
+      <a href="company.html">About &amp; company info</a>
+      <a href="support.html#complaints">Complaints</a>
+      <a href="https://codingailabs.com" target="_blank" rel="noopener">codingailabs.com ↗</a>
+      <a href="mailto:info@codingailabs.com">info@codingailabs.com</a>
+      <a href="tel:+447452023861">+44 7452023861</a>
     </div>
     <div class="footer-col">
       <h4>Legal</h4>
       <a href="risk.html">Risk disclosure</a>
-      <a href="privacy.html">Privacy</a>
-      <a href="terms.html">Terms</a>
-      <a href="cookies.html">Cookies</a>
+      <a href="privacy.html">Privacy policy</a>
+      <a href="terms.html">Terms of use (EULA)</a>
+      <a href="disclaimer.html">Disclaimer</a>
+      <a href="cookies.html">Cookie policy</a>
+      <a href="delete-account.html">Delete account &amp; data</a>
     </div>
   </div>
+  <div class="footer-legal">
+    <p><strong>Company information.</strong> 6 Trader is a software product developed and operated by CODING AI LABS LTD, a company registered in England &amp; Wales (Company No. 16726911). Registered office: 71–75 Shelton Street, Covent Garden, London, WC2H 9JQ, United Kingdom. Email: info@codingailabs.com · Phone / WhatsApp: +44 7452023861.</p>
+    <p><strong>Risk warning.</strong> CFDs and other leveraged products are complex instruments and come with a high risk of losing money rapidly due to leverage. You should consider whether you understand how these products work and whether you can afford to take the high risk of losing your money. 6 Trader is trading software only: CODING AI LABS LTD is not a broker, does not execute trades, does not hold client money and does not provide investment advice. Trading services are provided by the broker you select, under that broker’s own licence and terms.</p>
+  </div>
   <div class="footer-bottom">
-    <span>&copy; <span data-year></span> 6 Trader. All rights reserved.</span>
+    <span>&copy; <span data-year></span> CODING AI LABS LTD. All rights reserved. · Company No. 16726911 · Registered in England &amp; Wales</span>
     <span>Trading involves risk. Capital is at risk.</span>
   </div>
 </footer>
-<script src="js/main.js"></script>
-
+<a class="wa-float" href="https://wa.me/447452023861?text=Hi%20Coding%20AI%20Labs%2C%20I%20would%20like%20to%20know%20more%20about%20the%206%20Trader%20platform." target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp">
+  <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 7L3 29l6.4-2c2 1.1 4.3 1.7 6.6 1.7 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.4c-2.1 0-4.1-.6-5.9-1.7l-.4-.2-3.8 1.2 1.2-3.7-.3-.4c-1.2-1.8-1.8-3.8-1.8-5.9C5 9.9 10 5.1 16 5.1S27 9.9 27 15.8s-5 10.6-11 10.6zm6-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1c-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.7s1.2 3.2 1.4 3.4c.2.2 2.4 3.6 5.8 5 .8.3 1.4.5 1.9.7.8.3 1.6.2 2.2.1.7-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.7-.4z"/></svg>
+  <span>Chat on WhatsApp</span>
+</a>
+<!-- footer:end -->
+<script src="js/main.js?v=8" defer></script>
+<script src="js/effects.js?v=8" defer></script><script src="js/app-ui.js?v=8" defer></script>
 </body>
 </html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Sora:wght@500;600;700&display=swap" />
+<link rel="stylesheet" href="../../css/brand.css" />
+<link rel="stylesheet" href="../../css/layout.css" />
+<style>
+  html, body { margin: 0; min-height: 0; }
+  .og {
+    width: 1200px; height: 630px; box-sizing: border-box; padding: 70px 80px;
+    display: flex; flex-direction: column; justify-content: space-between;
+    background:
+      radial-gradient(60% 80% at 100% 0%, rgba(34,211,238,.25), transparent 60%),
+      radial-gradient(70% 90% at 0% 100%, rgba(168,85,247,.4), transparent 60%),
+      #07060d;
+    position: relative; overflow: hidden;
+  }
+  .og::after { content:''; position:absolute; right:-80px; bottom:-120px; width:620px; height:620px; border-radius:50%;
+    border: 2px solid rgba(168,85,247,.35); box-shadow: 0 0 80px rgba(168,85,247,.25) inset; }
+  .brand { gap: 16px; }
+  .brand img { width: 96px; height: 96px; border-radius: 24px; }
+  .brand-word { font-size: 72px; }
+  h1 { font-size: 64px; line-height: 1.05; margin: 0; max-width: 900px; letter-spacing: -.04em; }
+  .chips { display: flex; gap: 14px; flex-wrap: wrap; }
+  .chips span { padding: 12px 22px; border-radius: 999px; border: 1px solid rgba(255,255,255,.16); background: rgba(255,255,255,.05);
+    color: #e4e4e7; font: 600 22px var(--font-body); }
+  .by { color: #a1a1aa; font: 500 22px var(--font-body); }
+  .by b { color: #d8b4fe; }
+</style></head>
+<body><div class="og">
+  <span class="brand"><img src="../icon-256.png" alt="" /><span class="brand-word">Trader</span></span>
+  <h1>The AI-native <span class="glow-text">white label trading platform</span></h1>
+  <div class="chips"><span>LP bridge</span><span>Matching engine</span><span>AI + MCP</span><span>Strategies &amp; automation</span><span>Web · iOS · Android</span></div>
+  <div class="by">A product of <b>CODING AI LABS LTD</b> · London</div>
+</div></body></html>
