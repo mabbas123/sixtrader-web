@@ -11,6 +11,10 @@
   const map = { standard: 'Standard Licence', whitelabel: 'White Label', premium: 'Premium Licence', full: 'Full Licence' };
   if (plan && map[plan]) form.plan.value = map[plan];
 
+  // An estimate made on the pricing page lands in the message, where the visitor can still change it.
+  const estimate = new URLSearchParams(location.search).get('estimate');
+  if (estimate && !form.elements.message.value) form.elements.message.value = estimate.slice(0, 800);
+
   let via = 'whatsapp';
   form.querySelectorAll('[data-send]').forEach((b) => b.addEventListener('click', () => (via = b.dataset.send)));
 

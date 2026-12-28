@@ -1,0 +1,24 @@
+/* Price estimate on the pricing page. Colours come from brand.css. */
+.est-form { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.1rem 1.4rem; padding: 1.6rem; border: 1px solid rgba(255, 255, 255, 0.09); border-radius: 20px; background: rgba(255, 255, 255, 0.03); }
+.est-form[hidden] { display: none; }
+.est-form > label { display: grid; gap: 0.35rem; font-size: 0.9rem; font-weight: 600; color: #d4d4d8; }
+.est-form input[type="number"] { width: 100%; padding: 0.8rem 0.9rem; border-radius: 12px; border: 1px solid rgba(255, 255, 255, 0.12); background: rgba(5, 5, 8, 0.7); color: #fff; font: 600 1rem var(--font-body); }
+.est-form input:focus-visible { outline: 2px solid var(--cyan); outline-offset: 2px; }
+.est-form fieldset { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 0.7rem 1.2rem; margin: 0; padding: 0; border: 0; }
+.est-form legend { margin-bottom: 0.7rem; font-size: 0.9rem; font-weight: 600; color: #d4d4d8; }
+.est-form fieldset label { display: flex; gap: 0.6rem; align-items: flex-start; min-height: 1.75rem; color: var(--muted); font-size: 0.93rem; cursor: pointer; }
+.est-form input[type="checkbox"] { width: 1.1rem; height: 1.1rem; margin-top: 0.25rem; accent-color: var(--primary); flex: none; }
+.est-out { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.1rem; margin-top: 1.4rem; align-items: stretch; }
+.est-card { display: flex; flex-direction: column; padding: 1.5rem; border-radius: 20px; border: 1px solid rgba(255, 255, 255, 0.09); background: rgba(255, 255, 255, 0.03); }
+.est-card.is-best { border-color: rgba(168, 85, 247, 0.6); background: rgba(168, 85, 247, 0.08); }
+.est-card.is-off { opacity: 0.72; }
+.est-card h3 { margin: 0.8rem 0 0.3rem; }
+.est-card .plan-price b { font-size: 1.9rem; }
+.est-miss { margin: 0.4rem 0 0; font-size: 0.93rem; }
+.est-lines { list-style: none; margin: 0 0 1.3rem; padding: 0; display: grid; gap: 0.45rem; font-size: 0.9rem; color: var(--muted); }
+.est-lines li { display: flex; justify-content: space-between; gap: 1rem; }
+.est-lines b { color: #e4e4e7; font-variant-numeric: tabular-nums; }
+.est-card .btn { margin-top: auto; }
+.est-full { grid-column: 1 / -1; margin: 0; }
+@media (max-width: 900px) { .est-out { grid-template-columns: 1fr; } }
+@media (max-width: 600px) { .est-form { grid-template-columns: 1fr; padding: 1.2rem; } }

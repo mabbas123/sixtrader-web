@@ -35,6 +35,7 @@
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://sixtrader.com/#org","name":"CODING AI LABS LTD","alternateName":"Coding AI Labs","url":"https://codingailabs.com","logo":"https://sixtrader.com/assets/icon-512.png","email":"info@codingailabs.com","telephone":"+44 7452023861","address":{"@type":"PostalAddress","streetAddress":"71–75 Shelton Street, Covent Garden","addressLocality":"London","postalCode":"WC2H 9JQ","addressCountry":"GB"},"contactPoint":[{"@type":"ContactPoint","contactType":"sales","telephone":"+44 7452023861","email":"info@codingailabs.com","availableLanguage":["English"],"url":"https://sixtrader.com/contact.html"},{"@type":"ContactPoint","contactType":"customer support","telephone":"+44 7452023861","email":"support@sixtrader.com","availableLanguage":["English"],"url":"https://sixtrader.com/support.html"}],"sameAs":["https://codingailabs.com"]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://sixtrader.com/"},{"@type":"ListItem","position":2,"name":"Pricing","item":"https://sixtrader.com/pricing.html"}]},{"@type":"Product","name":"6 Trader trading platform licence","brand":{"@type":"Brand","name":"6 Trader"},"description":"White label trading platform licences for brokers and prop firms.","image":"https://sixtrader.com/assets/og/og-default.png","offers":[{"@type":"Offer","name":"Standard Licence","price":"990","priceCurrency":"USD","priceSpecification":{"@type":"UnitPriceSpecification","price":"990","priceCurrency":"USD","unitText":"MONTH"},"url":"https://sixtrader.com/pricing.html","seller":{"@id":"https://sixtrader.com/#org"}},{"@type":"Offer","name":"White Label","price":"1990","priceCurrency":"USD","priceSpecification":{"@type":"UnitPriceSpecification","price":"1990","priceCurrency":"USD","unitText":"MONTH"},"url":"https://sixtrader.com/pricing.html","seller":{"@id":"https://sixtrader.com/#org"}},{"@type":"Offer","name":"Premium Licence","price":"3490","priceCurrency":"USD","priceSpecification":{"@type":"UnitPriceSpecification","price":"3490","priceCurrency":"USD","unitText":"MONTH"},"url":"https://sixtrader.com/pricing.html","seller":{"@id":"https://sixtrader.com/#org"}}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is there a setup fee?","acceptedAnswer":{"@type":"Answer","text":"The Standard Licence has no setup fee. White Label and Premium have a one-off setup fee covering infrastructure, branding and app publication. Full Licence pricing is quoted individually."}},{"@type":"Question","name":"What is the difference between White Label and the Standard Licence?","acceptedAnswer":{"@type":"Answer","text":"With the Standard Licence your broker server runs on the 6 Trader platform and is listed in the 6 Trader apps. White Label gives you fully branded web, iOS and Android apps under your own name, domain and store accounts."}},{"@type":"Question","name":"Is liquidity included?","acceptedAnswer":{"@type":"Answer","text":"The LP bridge is included in every plan. Liquidity and market data are contracted with your chosen providers; Coding AI Labs can introduce partners."}},{"@type":"Question","name":"Can I upgrade later?","acceptedAnswer":{"@type":"Answer","text":"Yes. You can move from Standard to White Label or Premium at any time; we migrate accounts, groups and history for you."}},{"@type":"Question","name":"How long is the contract?","acceptedAnswer":{"@type":"Answer","text":"Monthly plans run on a 12-month minimum term for White Label and Premium, and month-to-month for Standard. Annual prepayment saves 15%."}},{"@type":"Question","name":"Do you offer a demo?","acceptedAnswer":{"@type":"Answer","text":"Yes — book a live demo or ask for a demo server through the contact page or WhatsApp."}}]}]}</script>
   <link rel="stylesheet" href="css/devices.css?v=8" />
   <link rel="stylesheet" href="css/sections.css?v=8" />
+  <link rel="stylesheet" href="css/estimate.css?v=1" />
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -105,6 +106,30 @@
         <ul class="check-list"><li>Unlimited accounts & white labels</li><li>Server licence — private cloud or on-premise</li><li>Run sub-white-labels for your own clients</li><li>Custom modules & integrations</li><li>Source-code escrow options</li><li>Dedicated engineering team</li><li>Compliance & migration assistance</li></ul>
       </article></div>
     <p class="demo-small" style="text-align:center">Prices in US dollars, excluding VAT and third-party liquidity / data costs. Annual billing saves 15%. Final terms are confirmed in your licence agreement.</p>
+  </div>
+</section>
+
+<section class="section" id="estimate">
+  <div class="section-inner">
+    <div class="section-head center"><div class="eyebrow">Price estimate</div><h2>What would you pay?</h2><p>Set your size and tick what you need. You see each plan's total, add-ons included, before you talk to anyone.</p></div>
+    <form class="est-form" data-estimate hidden>
+      <label>Live accounts<input type="number" name="accounts" min="1" max="100000" step="1" value="500" inputmode="numeric" /></label>
+      <label>Liquidity providers<input type="number" name="lps" min="1" max="50" step="1" value="1" inputmode="numeric" /></label>
+      <fieldset>
+        <legend>What you need</legend>
+        <label><input type="checkbox" name="brand" />Apps and web under your own brand</label>
+        <label><input type="checkbox" name="book" />B-book or hybrid execution</label>
+        <label><input type="checkbox" name="ai" />AI trading assistant</label>
+        <label><input type="checkbox" name="mcp" />MCP server for AI agents</label>
+        <label><input type="checkbox" name="dedicated" />Dedicated servers</label>
+        <label><input type="checkbox" name="engine" />In-house matching engine</label>
+        <label><input type="checkbox" name="prop" />Prop firm module</label>
+        <label><input type="checkbox" name="crm" />Forex or Prop CRM</label>
+        <label><input type="checkbox" name="annual" />Pay the licence yearly</label>
+      </fieldset>
+    </form>
+    <div class="est-out" data-estimate-out aria-live="polite"><p>This estimate needs JavaScript. All prices are also listed on this page.</p></div>
+    <p class="demo-small" style="text-align:center">An estimate from the prices on this page, in US dollars, without VAT and third-party liquidity or data costs. The 15% for paying yearly is counted on the licence only. Your quote is what counts.</p>
   </div>
 </section>
 
@@ -217,5 +242,6 @@
 <!-- footer:end -->
 <script src="js/main.js?v=8" defer></script>
 <script src="js/effects.js?v=8" defer></script>
+<script src="js/estimate.js?v=1" defer></script>
 </body>
 </html>
